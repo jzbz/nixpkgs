@@ -41,6 +41,8 @@ rustPlatform.buildRustPackage (finalAttrs: {
   pname = "patina";
   version = "0.2.0";
 
+  __structuredAttrs = true;
+
   src = fetchFromGitHub {
     owner = "jzbz";
     repo = "patina";
