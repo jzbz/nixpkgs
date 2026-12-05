@@ -36,6 +36,8 @@ rustPlatform.buildRustPackage (finalAttrs: {
   pname = "rpgp";
   version = "0.1.6";
 
+  __structuredAttrs = true;
+
   src = fetchFromGitHub {
     owner = "jzbz";
     repo = "rpgp";
