@@ -22,6 +22,8 @@ buildGoModule (finalAttrs: {
   pname = "brb";
   version = "0.5.0";
 
+  __structuredAttrs = true;
+
   src = fetchFromGitHub {
     owner = "jzbz";
     repo = "brb";
